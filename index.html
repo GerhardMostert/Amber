@@ -125,7 +125,7 @@ h3{font-size:28px}
 
 /* ---------- AMENITIES ---------- */
 .amenities{background:var(--paper)}
-.amen-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:40px 20px;margin-top:50px}
+.amen-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:40px 20px;margin-top:50px}
 .amen{text-align:center;padding:10px;transition:transform .25s}
 .amen:hover{transform:translateY(-4px)}
 .amen .icon{display:block;font-size:46px;color:var(--amber);margin:0 auto 12px;stroke-width:1.4}
@@ -219,7 +219,7 @@ h3{font-size:28px}
 .gtk{background:linear-gradient(180deg,var(--cream),#f1e8d6);position:relative;overflow:hidden}
 .gtk h2{font-family:'Great Vibes',cursive;font-weight:400;font-size:clamp(50px,6vw,72px);color:var(--green-dark)}
 .gtk .sub{font-size:19px;color:var(--brown);margin-top:-4px}
-.gtk-grid{display:grid;grid-template-columns:repeat(4,1fr);margin-top:46px;position:relative;z-index:2}
+.gtk-grid{display:grid;grid-template-columns:repeat(3,1fr);margin-top:46px;position:relative;z-index:2}
 .gtk-item{text-align:center;padding:10px 24px;border-left:1px solid #d9bf8e}
 .gtk-item:first-child{border-left:none}
 .gtk-item .circle{width:90px;height:90px;border-radius:50%;background:var(--green);color:#fff;display:flex;align-items:center;justify-content:center;margin:0 auto 16px;font-size:42px}
@@ -341,8 +341,7 @@ footer li .icon{font-size:19px;margin-top:4px;color:var(--amber-light)}
   .unit-block,.unit-block.flip{grid-template-columns:1fr}
   .unit-block.flip .collage{order:0}
   .collage{height:460px}
-  .gtk-grid{grid-template-columns:1fr 1fr;gap:34px 0}
-  .gtk-item:nth-child(3){border-left:none}
+  .gtk-item{padding:10px 14px}
   .explore-grid{grid-template-columns:1fr 1fr}
   .seasons{grid-template-columns:1fr 1fr}
   .f-grid{grid-template-columns:1fr 1fr}
@@ -461,9 +460,8 @@ footer li .icon{font-size:19px;margin-top:4px;color:var(--amber-light)}
         <div class="amen reveal"><svg class="icon"><use href="#i-flame"/></svg><span>Wood-burning fireplaces</span></div>
         <div class="amen reveal"><svg class="icon"><use href="#i-chair"/></svg><span>Private patios</span></div>
         <div class="amen reveal"><svg class="icon"><use href="#i-braai"/></svg><span>Private braai facilities</span></div>
-        <div class="amen reveal"><svg class="icon"><use href="#i-car"/></svg><span>Private parking</span></div>
+        <div class="amen reveal"><svg class="icon"><use href="#i-car"/></svg><span>Safe parking</span></div>
         <div class="amen reveal"><svg class="icon"><use href="#i-wifi"/></svg><span>Complimentary Wi-Fi</span></div>
-        <div class="amen reveal"><svg class="icon"><use href="#i-paw"/></svg><span>Pet-friendly by arrangement</span></div>
         <div class="amen reveal"><svg class="icon"><use href="#i-flower"/></svg><span>Beautiful garden setting</span></div>
       </div>
     </div>
@@ -536,7 +534,7 @@ footer li .icon{font-size:19px;margin-top:4px;color:var(--amber-light)}
         <span class="eyebrow">Stay with us</span>
         <h2>Comfort meets country charm</h2>
         <div class="divider"></div>
-        <p class="lead">Each unit is fully self-catering and completely private, with its own vine-covered patio, braai, wood-burning fireplace and parking.</p>
+        <p class="lead">Each unit is fully self-catering and completely private, with its own vine-covered patio, braai, wood-burning fireplace and safe parking.</p>
       </div>
       <div id="acc-units"></div>
       <div class="note-card reveal">
@@ -686,10 +684,9 @@ footer li .icon{font-size:19px;margin-top:4px;color:var(--amber-light)}
             <label>Check-in<input name="checkin" type="date" required></label>
             <label>Check-out<input name="checkout" type="date" required></label>
           </div>
-          <div class="f-row three">
+          <div class="f-row">
             <label>Adults<input name="adults" type="number" min="1" max="4" value="2"></label>
             <label>Children<input name="children" type="number" min="0" max="2" value="0"></label>
-            <label>Pets?<select name="pets"><option>No</option><option>Yes</option></select></label>
           </div>
           <label>Bed setup<select name="beds"><option>King-size bed</option><option>Split into two single beds</option></select></label>
           <label>Message<textarea name="message" placeholder="Anything else we should know?"></textarea></label>
@@ -744,7 +741,7 @@ footer li .icon{font-size:19px;margin-top:4px;color:var(--amber-light)}
       <h4>Good to know</h4>
       <ul>
         <li><svg class="icon"><use href="#i-clock"/></svg><span>Check-in: 14:00<br>Check-out: 10:00</span></li>
-        <li><svg class="icon"><use href="#i-paw"/></svg><span>Pets by prior arrangement</span></li>
+        <li><svg class="icon"><use href="#i-car"/></svg><span>Safe parking</span></li>
         <li><svg class="icon"><use href="#i-nosmoke"/></svg><span>Non-smoking units</span></li>
       </ul>
     </div>
@@ -775,7 +772,6 @@ footer li .icon{font-size:19px;margin-top:4px;color:var(--amber-light)}
       <p class="sub">A few helpful details before your stay.</p>
       <div class="gtk-grid">
         <div class="gtk-item"><div class="circle"><svg class="icon"><use href="#i-calendar"/></svg></div><h4>Check-in &amp; Check-out</h4><div class="times">Check-in: <b>14:00</b><br>Check-out: <b>10:00</b></div></div>
-        <div class="gtk-item"><div class="circle"><svg class="icon"><use href="#i-paw"/></svg></div><h4>Pet-friendly</h4><p>Subject to prior approval.<br>Additional fees apply.</p></div>
         <div class="gtk-item"><div class="circle"><svg class="icon"><use href="#i-nosmoke"/></svg></div><h4>Non-smoking units</h4><p>No smoking indoors.</p></div>
         <div class="gtk-item"><div class="circle"><svg class="icon"><use href="#i-users"/></svg></div><h4>Travelling together?</h4><p>Both units can be reserved for families or friends travelling together.</p></div>
       </div>
@@ -941,7 +937,7 @@ const UNITS = {
     features:[
       ["users","Accommodates 2 adults"],["bed","King-size bed (can split into 2 singles)"],["pot","Fully equipped kitchen"],
       ["bath","Private bathroom (bath and shower)"],["flame","Wood-burning fireplace"],["chair","Private patio"],
-      ["braai","Private braai facilities"],["car","Private parking"],["wifi","Complimentary Wi-Fi"],["paw","Pet-friendly by prior arrangement"]
+      ["braai","Private braai facilities"],["car","Safe parking"],["wifi","Complimentary Wi-Fi"]
     ],
     collage:["u1_11","u1_0","u1_1","u1_2","u1_6"],
     banner:"u1_9"
@@ -957,8 +953,8 @@ const UNITS = {
     features:[
       ["users","Accommodates 2 adults and 1 child"],["bed","King-size bed (can split into 2 singles)"],["sofa","Sleeper couch for a child"],
       ["pot","Fully equipped kitchen"],["bath","Private bathroom (bath and shower)"],["flame","Wood-burning fireplace"],
-      ["chair","Private vine-covered patio"],["braai","Private braai facilities"],["car","Private parking"],
-      ["wifi","Complimentary Wi-Fi"],["paw","Pet-friendly by prior arrangement"]
+      ["chair","Private vine-covered patio"],["braai","Private braai facilities"],["car","Safe parking"],
+      ["wifi","Complimentary Wi-Fi"]
     ],
     collage:["u2_0","u2_9","u2_4","u2_2","u2_8"],
     banner:"u2_7"
@@ -1258,7 +1254,6 @@ Check-in: ${fmt(f.checkin)}
 Check-out: ${fmt(f.checkout)}
 Adults: ${f.adults}
 Children: ${f.children}
-Bringing pets: ${f.pets}
 Bed setup: ${f.beds}
 
 ${f.message||""}
